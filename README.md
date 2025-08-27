@@ -1,2 +1,4 @@
-# orthopoly
-Implementation of orthogonal polynomials for stepwise regression
+# orthoPoly
+Implementation of orthogonal polynomials for stepwise regression in MATLAB.
+
+Approximating a function $f$ means finding a simpler function which appoximates $f$. When only some values assumed by the function $f(x)$ in correspondence of given $x$ are known, polynomials provide a convenient way to approximate the unknow function $f(x)$. The class othoPoly provides methods for building a regression matrix which includes all the multivariate polynomial terms up to a given degree $d$ for a given set of variables  $x_1 , x_2, \dots , x_n$. Then that matrix can be used in the stepwise regression (stepwiselm in MATLAB) to estimate the coefficients of the polynomial approximation of the real function $y=f(x)$ with $x \in \mathbb{R}^n$. The included example "peaks" provides a GUIDE for this class.
